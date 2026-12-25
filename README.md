@@ -7,7 +7,7 @@
 <h3 align="center">Full Stack Developer</h3>
 
 <p align="center">
-  🚀 +6 anos de experiência • 💼 Open to Work • 🌎 Brasil
+  🚀 +8 anos de experiência • 💼 Open to Work • 🌎 Brasil
 </p>
 
 ---
