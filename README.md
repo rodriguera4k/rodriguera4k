@@ -2,7 +2,7 @@
 
 <p align="center">🚀 +8 anos de experiência &nbsp;•&nbsp; 💼 Aberto a vagas &nbsp;•&nbsp; 🎓 Ciência da Computação &nbsp;•&nbsp; 🌎 Remoto ou híbrido</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/rodrigo-granzotto-0a6abb216/"><img src="assets/linkedin.svg" alt="Fale comigo no LinkedIn"></a> <a href="mailto:rodrigogranzotto173@gmail.com"><img src="assets/email.svg" alt="E-mail"></a></p>
+<p align="center"><a href="https://rodrigo-granzotto.vercel.app"><img src="assets/portfolio.svg" alt="Ver meu portfólio"></a> <a href="https://www.linkedin.com/in/rodrigo-granzotto-0a6abb216/"><img src="assets/linkedin.svg" alt="Fale comigo no LinkedIn"></a> <a href="mailto:rodrigogranzotto173@gmail.com"><img src="assets/email.svg" alt="E-mail"></a></p>
 
 ## 🧠 Sobre mim
 
@@ -52,5 +52,6 @@ Sou bacharel em **Ciência da Computação** e tenho **inglês avançado**.
 
 ## 📫 Contato
 
+- **Portfólio:** [rodrigo-granzotto.vercel.app](https://rodrigo-granzotto.vercel.app)
 - **E-mail:** [rodrigogranzotto173@gmail.com](mailto:rodrigogranzotto173@gmail.com)
 - **LinkedIn:** [linkedin.com/in/rodrigo-granzotto-0a6abb216](https://www.linkedin.com/in/rodrigo-granzotto-0a6abb216/)
